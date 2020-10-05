@@ -1,0 +1,16 @@
+# Vlog #1
+
+## Team Introduction
+* Tristan Brown-Hannibal
+    * A 3rd year SSE student with aspirations of living somewhere warm
+* Wilbur Dulce
+    * (insert intro)
+* Syed Muhammad Ali Haidry
+    * (insert intro)
+
+## Project idea & business opportunity
+>Buying textbooks new feels like a racket. Selling them back at a less than 10% of what you bought them for feels even worse. That is why many students seek to cut out the traditional merchant, opting to buy and sell directly to the students.  
+
+Our project idea is to create a user-serving book market place, in which, the main users are the students themselves. The ability to cut out the painful cost of buying and selling at a traditional store would be very welcome to most.
+
+
