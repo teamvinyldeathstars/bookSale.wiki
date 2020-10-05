@@ -1,4 +1,3 @@
-# Vlog #1
 
 ## Team Introduction
 * Tristan Brown-Hannibal
