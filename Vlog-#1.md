@@ -17,5 +17,8 @@ Our project idea is to create a user-serving book market place, in which, the ma
 ## Reason
 >_Textbooks should be cheap_.  
 
-The process of getting an education should not be a burden, but many students feel the pressure all the same. One great stressor 
+The process of getting an education should not be a burden, but many students feel the pressure all the same. One great stressor that many students face is the one of finance. Students have continually paid exponential fees as the years go by, and textbooks costs are no exception. Textbooks are a large part of cost of attending post-secondary education. If we could find a way to alleviate those costs, then we help to make an end goal we all want more accessible, the betterment of our society through the education of its people.
+
+## Impact
+>When we are done the burden of textbook costs will now be reduced for the students so we think we need to connect students selling to students buying.
 
