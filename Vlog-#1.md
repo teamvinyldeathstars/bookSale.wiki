@@ -22,3 +22,9 @@ The process of getting an education should not be a burden, but many students fe
 ## Impact
 >When we are done the burden of textbook costs will now be reduced for the students so we think we need to connect students selling to students buying.
 
+## Who/Our Audience
+Our audience would in ideal be most Canadian post-secondary students, but with the limited scope of the project, it will probably end up being mostly for Students at the University of Regina. It is these students opinions who matter most to our success, our goals can only be achieved if they are willing to use it. Since we are concerned for the time being with mainly UofR students at the time being, we are most likely dealing with a majority of users in Saskatchewan, but not solely. We should accommodate students living outside of Saskatchewan, but once again limiting scale, still within Canada. Since these are students, they will mostly consume their information online, or on campus news outlets.
+
+## What
+
+
