@@ -5,7 +5,7 @@
 * Wilbur Dulce
     * (insert intro)
 * Syed Muhammad Ali Haidry
-    * (insert intro)
+    * Master of Engineering student in SSE.
 
 ## Project idea & business opportunity
 >### Problem  
