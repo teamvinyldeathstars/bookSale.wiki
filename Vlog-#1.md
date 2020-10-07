@@ -20,7 +20,7 @@ Our project idea is to create a user-serving book market place, in which, the ma
 The process of getting an education should not be a burden, but many students feel the pressure all the same. One great stressor that many students face is the one of finance. Students have continually paid exponential fees as the years go by, and textbooks costs are no exception. Textbooks are a large part of cost of attending post-secondary education. If we could find a way to alleviate those costs, then we help to make an end goal we all want more accessible, the betterment of our society through the education of its people.
 
 ## Impact
->When we are done the burden of textbook costs will be reduced for students so we think we need to connect students selling to students buying.
+>When we are done the burden of textbook costs will be reduced for students, so we think we need to improve the connection between those who want to sell, and those that want to buy.
 
 ## Who/Our Audience
 Our audience would in ideal be most Canadian post-secondary students, but with the limited scope of the project, it will probably end up being mostly for Students at the University of Regina. It is these students opinions who matter most to our success, our goals can only be achieved if they are willing to use it. Since we are concerned for the time being with mainly UofR students at the time being, we are most likely dealing with a majority of users in Saskatchewan, but not solely. We should accommodate students living outside of Saskatchewan, but once again limiting scale, still within Canada. Since these are students, they will mostly consume their information online, or on campus news outlets.
