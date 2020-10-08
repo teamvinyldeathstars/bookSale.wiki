@@ -1,4 +1,5 @@
-
+[![VLOG #1](https://img.youtube.com/vi/sS1eL5bSI0s/0.jpg)](https://www.youtube.com/watch?v=sS1eL5bSI0s)
+### [VLOG #1](https://www.youtube.com/watch?v=sS1eL5bSI0s)
 ## Team Introduction
 * Tristan Brown-Hannibal
     * A 3rd year SSE student with aspirations of living somewhere warm.
