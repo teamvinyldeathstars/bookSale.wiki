@@ -4,7 +4,6 @@
 * Tristan Brown-Hannibal
     * A 3rd year SSE student with aspirations of living somewhere warm.
 * Wilbur Dulce
-    *
 * Syed Muhammad Ali Haidry
     * Master of Engineering student in SSE.
 
