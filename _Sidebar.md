@@ -10,11 +10,8 @@
 * [Documentation](https://github.com/teamvinyldeathstars/bookSale/wiki/Documentation)
     - [Project Activity #1](https://github.com/teamvinyldeathstars/bookSale/wiki/Documentation#project-activity-2-documents)
         * [Business Case](https://github.com/teamvinyldeathstars/bookSale/blob/main/Documentation/Vinyl%20Deathstars%20-%20Business%20case.pdf)
-
         * [Project Charter](https://github.com/teamvinyldeathstars/bookSale/blob/main/Documentation/Vinyl%20Deathstars%20-%20Project%20Charter.pdf)
-
         * [Stakeholder Analysis](https://github.com/teamvinyldeathstars/bookSale/blob/main/Documentation/Vinyl%20Deathstars%20-%20stakeholder%20analysis.pdf)
-
         * [Stakeholder Management](https://github.com/teamvinyldeathstars/bookSale/blob/main/Documentation/Vinyl%20Deathstars%20-%20Stakeholder%20Management%20Plan.pdf)
 
         * [Project Roles and Responsibilities](https://github.com/teamvinyldeathstars/bookSale/blob/main/Documentation/Vinyl%20Deathstars%20-%20Project%20Roles%20and%20Responsibilities%20.pdf)
