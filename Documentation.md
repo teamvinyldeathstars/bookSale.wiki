@@ -1,1 +1,1 @@
-[Business Case](Documentation/Vinyl%20Deathstars%20-%20Business%20case.pdf)
+[Business Case](https://github.com/teamvinyldeathstars/bookSale/blob/main/Documentation/Vinyl%20Deathstars%20-%20Business%20case.pdf)
