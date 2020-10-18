@@ -5,6 +5,8 @@
 
 ## Vlogs
 
+* [Vlog #1](https://github.com/teamvinyldeathstars/bookSale/wiki/Vlog-%231)
+
 
 
 
