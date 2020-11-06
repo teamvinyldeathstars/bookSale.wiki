@@ -16,7 +16,7 @@
 
 ---
 
-## Project Activity #2 Documents
+## Project Activity #3 Documents
 
 * [Activity Diagram](https://github.com/teamvinyldeathstars/bookSale/blob/main/Documentation-ProjectActivity3/Vinyl%20Deathstars%20-%20Activity%20Diagram.pdf)
 
