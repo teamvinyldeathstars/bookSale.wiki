@@ -7,7 +7,7 @@
 
 * [Vlog #1](https://github.com/teamvinyldeathstars/bookSale/wiki/Vlog-%231)
 * [Vlog #2](https://github.com/teamvinyldeathstars/bookSale/wiki/Vlog-%232)
-* [VLOG #3](https://github.com/teamvinyldeathstars/bookSale/wiki/Vlog-%233)
+* [Vlog #3](https://github.com/teamvinyldeathstars/bookSale/wiki/Vlog-%233)
 
 
 
