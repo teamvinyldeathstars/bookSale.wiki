@@ -1,5 +1,7 @@
 ## Project Activity #2 Documents
 
+---
+
 * [Business Case](https://github.com/teamvinyldeathstars/bookSale/blob/main/Documentation-ProjectActivity2/Vinyl%20Deathstars%20-%20Business%20case.pdf)
 
 * [Project Charter](https://github.com/teamvinyldeathstars/bookSale/blob/main/Documentation-ProjectActivity2/Vinyl%20Deathstars%20-%20Project%20Charter.pdf)
