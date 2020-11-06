@@ -8,6 +8,7 @@
         - [Who/Our Audience](https://github.com/teamvinyldeathstars/bookSale/wiki/Vlog-%231#whoour-audience)
         - [What](https://github.com/teamvinyldeathstars/bookSale/wiki/Vlog-%231#what)
    - [Vlog #2](https://github.com/teamvinyldeathstars/bookSale/wiki/Vlog-%232)
+   - [Vlog #2](https://github.com/teamvinyldeathstars/bookSale/wiki/Vlog-%233)
 * [Documentation](https://github.com/teamvinyldeathstars/bookSale/wiki/Documentation)
     - [Project Activity #2](https://github.com/teamvinyldeathstars/bookSale/wiki/Documentation#project-activity-2-documents)
         * [Business Case](https://github.com/teamvinyldeathstars/bookSale/blob/main/Documentation/Vinyl%20Deathstars%20-%20Business%20case.pdf)
