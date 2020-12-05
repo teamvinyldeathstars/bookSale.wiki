@@ -13,6 +13,9 @@
 ## Documentation
 Can be found [here](https://github.com/teamvinyldeathstars/bookSale/wiki/Documentation)
 
+## Installation Guide
+Can be found [here](https://github.com/teamvinyldeathstars/bookSale/blob/main/README.md)
+
 
 
 
