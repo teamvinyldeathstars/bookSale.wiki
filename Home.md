@@ -16,6 +16,9 @@ Can be found [here](https://github.com/teamvinyldeathstars/bookSale/wiki/Documen
 ## Installation Guide
 Can be found [here](https://github.com/teamvinyldeathstars/bookSale/blob/main/README.md)
 
+## Future MVP
+Can be found [here](https://github.com/teamvinyldeathstars/bookSale/projects/3)
+
 
 
 
