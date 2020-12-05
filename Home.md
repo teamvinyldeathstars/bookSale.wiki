@@ -10,6 +10,9 @@
 * [Vlog #3](https://github.com/teamvinyldeathstars/bookSale/wiki/Vlog-%233)
 * [Vlog #5](https://github.com/teamvinyldeathstars/bookSale/wiki/Vlog-%235)
 
+## Documentation
+Can be found [here](https://github.com/teamvinyldeathstars/bookSale/wiki/Documentation)
+
 
 
 
