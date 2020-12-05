@@ -9,6 +9,7 @@
         - [What](https://github.com/teamvinyldeathstars/bookSale/wiki/Vlog-%231#what)
    - [Vlog #2](https://github.com/teamvinyldeathstars/bookSale/wiki/Vlog-%232)
    - [Vlog #3](https://github.com/teamvinyldeathstars/bookSale/wiki/Vlog-%233)
+- [Vlog #3](https://github.com/teamvinyldeathstars/bookSale/wiki/Vlog-%235)
 * [Documentation](https://github.com/teamvinyldeathstars/bookSale/wiki/Documentation)
     - [Project Activity #2](https://github.com/teamvinyldeathstars/bookSale/wiki/Documentation#project-activity-2-documents)
         * [Business Case](https://github.com/teamvinyldeathstars/bookSale/blob/main/Documentation-ProjectActivity2/Vinyl%20Deathstars%20-%20Business%20case.pdf)
